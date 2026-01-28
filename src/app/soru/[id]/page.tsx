@@ -154,17 +154,17 @@ export default async function QuestionDetailPage({
 
                                 <div className="mt-8 pt-8 border-t border-gray-100">
                                     <p className="text-center text-gray-500 mb-4 font-medium">Bu çözüm yardımcı oldu mu?</p>
-                                    <div className="flex justify-center gap-4">
-                                        <div className="flex flex-col items-center gap-1">
-                                            <button className="flex items-center gap-2 px-6 py-2 bg-gray-50 hover:bg-green-50 text-gray-600 hover:text-green-600 rounded-full transition-colors border border-gray-200 hover:border-green-200 group">
+                                    <div className="flex flex-col sm:flex-row justify-center gap-4">
+                                        <div className="flex flex-col items-center gap-1 w-full sm:w-auto">
+                                            <button className="flex items-center justify-center gap-2 px-6 py-2 bg-gray-50 hover:bg-green-50 text-gray-600 hover:text-green-600 rounded-full transition-colors border border-gray-200 hover:border-green-200 group w-full sm:w-auto">
                                                 <ThumbsUp size={20} className="group-hover:scale-110 transition-transform" />
                                                 <span>Evet, Teşekkürler</span>
                                             </button>
                                             <span className="text-xs text-green-600 font-medium">+128 Öğrenci, 32 Öğretmen</span>
                                         </div>
 
-                                        <div className="flex flex-col items-center gap-1">
-                                            <button className="flex items-center gap-2 px-6 py-2 bg-gray-50 hover:bg-red-50 text-gray-600 hover:text-red-600 rounded-full transition-colors border border-gray-200 hover:border-red-200 group">
+                                        <div className="flex flex-col items-center gap-1 w-full sm:w-auto">
+                                            <button className="flex items-center justify-center gap-2 px-6 py-2 bg-gray-50 hover:bg-red-50 text-gray-600 hover:text-red-600 rounded-full transition-colors border border-gray-200 hover:border-red-200 group w-full sm:w-auto">
                                                 <ThumbsDown size={20} className="group-hover:scale-110 transition-transform" />
                                                 <span>Hayır, Anlamadım</span>
                                             </button>

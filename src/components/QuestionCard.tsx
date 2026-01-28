@@ -9,12 +9,12 @@ interface QuestionCardProps {
 export default function QuestionCard({ question }: QuestionCardProps) {
     return (
         <div className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
-            <div className="flex justify-between items-start mb-4">
-                <div>
+            <div className="flex flex-col sm:flex-row justify-between items-start mb-4 gap-2 sm:gap-0">
+                <div className="w-full sm:w-auto">
                     <span className="text-gray-500 text-sm font-medium">{question.category}</span>
-                    <h3 className="text-lg font-bold text-gray-900 mt-1">{question.text}</h3>
+                    <h3 className="text-lg font-bold text-gray-900 mt-1 break-words">{question.text}</h3>
                 </div>
-                <div className="flex items-center text-gray-400 text-sm gap-4 flex-shrink-0 whitespace-nowrap">
+                <div className="flex items-center text-gray-400 text-sm gap-4 flex-shrink-0 whitespace-nowrap mt-2 sm:mt-0 self-start sm:self-auto">
                     <div className="flex items-center gap-1">
                         <MessageSquare size={16} />
                         <span>{question.stats.answers} Cevap</span>
